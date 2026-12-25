@@ -72,8 +72,6 @@ Pemantauan arus dan komposisi lalu lintas secara manual membutuhkan waktu dan re
 
 5. Buka browser ke alamat lokal yang muncul (umumnya `http://localhost:8501`).
 
-> **Catatan Notebook:** Saat menjalankan ulang `UAP ML.ipynb` di Google Colab, ganti nilai `api_key="MY_API_KEY"` dengan API Key akun Roboflow Anda sendiri.
-
 ---
 
 ## 3. Deskripsi Model
